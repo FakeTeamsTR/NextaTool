@@ -8,3 +8,4 @@ A simple collection of useful web tools.
 
 - [Quackulator](https://faketeamstr.github.io/Quackulator/)
 - [Duck Search](https://faketeamstr.github.io/Duck-Search/)
+- [Duck Clock](https://faketeamstr.github.io/DuckClock/)
